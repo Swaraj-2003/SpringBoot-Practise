@@ -16,7 +16,7 @@ public class Student {
 
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
-	private int rollNo;
+	private Integer rollNo;
 	private String name;
 	private double marks;
 
